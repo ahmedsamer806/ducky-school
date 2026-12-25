@@ -4,32 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Ducky School</title>
-<meta name="claude:search" content="Marketing site and interactive demo for Ducky School, a white-label school management platform with learning, grades, attendance, fees and live school bus tracking. Switch between parent, student, teacher and school views and change sample data. Arabic and English, with a contact form for booking a demo. Similar to school ERP and LMS products.">
+<title>Schools LMS</title>
+<meta name="claude:search" content="Marketing site and interactive demo for Schools LMS, a white-label school management platform with learning, grades, attendance, fees and live school bus tracking. Switch between parent, student, teacher and school views and change sample data. Arabic and English, with a contact form for booking a demo. Similar to school ERP and LMS products.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Cairo:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
 <style>
 /* Layout concept: a roomy school-yard sheet. Soft blue-grey ground, deep teal for structure, one duck-yellow accent reserved for the mascot and the main buttons. */
 :root{
-  --bg:#f5f8fb; --surface:#ffffff; --surface2:#eaf1f6; --ink:#10243a; --muted:#566a7f; --line:#dbe4ec;
-  --brand:#0b6e7f; --brand-soft:#dcf0f3;
-  --duck:#ffc928; --duck-ink:#3b2a00; --cap:#1d5fa8; --beak:#ff9a1f;
-  --good:#17824f; --good-soft:#dcf3e7; --warn:#9a5b00; --warn-soft:#fdecc9; --bad:#b83232; --bad-soft:#fbe0e0;
-  --map:#e6eff5; --road:#ffffff; --shadow:0 1px 2px rgba(16,36,58,.06),0 10px 28px rgba(16,36,58,.07);
-  --display:'Baloo 2','Cairo',system-ui,sans-serif; --body:'Inter','Cairo',system-ui,sans-serif;
+--bg:#f3f7fc; --surface:#ffffff; --surface2:#e6eef9; --ink:#0f2557; --muted:#4f6286; --line:#d3deee;
+--brand:#0a6aa0; --brand-soft:#e3eefa;
+--duck:#e8590c; --duck-ink:#ffffff; --cap:#1b3faa; --beak:#e8590c;
+--good:#17824f; --good-soft:#dcf3e7; --warn:#9a5b00; --warn-soft:#fdecc9; --bad:#b83232; --bad-soft:#fbe0e0;
+--map:#e3ecf8; --road:#ffffff; --shadow:0 1px 2px rgba(16,36,58,.06),0 10px 28px rgba(16,36,58,.07);
+--display:'Baloo 2','Cairo',system-ui,sans-serif; --body:'Inter','Cairo',system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0b1620; --surface:#12212e; --surface2:#0f1c28; --ink:#eaf2f8; --muted:#9db1c3; --line:#243a4d;
-  --brand:#4cc5d9; --brand-soft:#123a45; --cap:#5ba6f0;
-  --good:#4fd08c; --good-soft:#12382a; --warn:#f0b24a; --warn-soft:#3b2d10; --bad:#ff8686; --bad-soft:#3d1c1c;
-  --map:#16283a; --road:#233d54; --shadow:none; color-scheme:dark}}
+--bg:#0a1530; --surface:#11204a; --surface2:#0d1a3d; --ink:#eaf2fb; --muted:#a5b6d4; --line:#24386b;
+--brand:#5cb8ec; --brand-soft:#16295a; --cap:#7f9bf5;
+--good:#4fd08c; --good-soft:#12382a; --warn:#f0b24a; --warn-soft:#3b2d10; --bad:#ff8686; --bad-soft:#3d1c1c;
+--map:#142a52; --road:#22407a; --shadow:none; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0b1620; --surface:#12212e; --surface2:#0f1c28; --ink:#eaf2f8; --muted:#9db1c3; --line:#243a4d;
-  --brand:#4cc5d9; --brand-soft:#123a45; --cap:#5ba6f0;
-  --good:#4fd08c; --good-soft:#12382a; --warn:#f0b24a; --warn-soft:#3b2d10; --bad:#ff8686; --bad-soft:#3d1c1c;
-  --map:#16283a; --road:#233d54; --shadow:none; color-scheme:dark}
+--bg:#0a1530; --surface:#11204a; --surface2:#0d1a3d; --ink:#eaf2fb; --muted:#a5b6d4; --line:#24386b;
+--brand:#5cb8ec; --brand-soft:#16295a; --cap:#7f9bf5;
+--good:#4fd08c; --good-soft:#12382a; --warn:#f0b24a; --warn-soft:#3b2d10; --bad:#ff8686; --bad-soft:#3d1c1c;
+--map:#142a52; --road:#22407a; --shadow:none; color-scheme:dark}
 :root[lang="ar"]{--display:'Cairo',system-ui,sans-serif;--body:'Cairo',system-ui,sans-serif}
-
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
@@ -48,10 +47,10 @@ section{padding-block:clamp(44px,7vw,88px)}
 :root[lang="ar"] .eyebrow{letter-spacing:0}
 .lede{color:var(--muted);font-size:1.08rem;max-width:62ch}
 .head{display:grid;gap:12px;margin-bottom:32px}
-
 /* header */
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-block:10px}
+.brand .logo{width:40px;height:40px;object-fit:contain;border-radius:8px;background:#fff;padding:2px}
 .brand{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:800;font-size:1.35rem;color:var(--ink);text-decoration:none}
 .brand svg{width:38px;height:38px}
 .nav{display:flex;gap:4px;order:3;width:100%;overflow-x:auto;scrollbar-width:none}
@@ -59,14 +58,12 @@ section{padding-block:clamp(44px,7vw,88px)}
 .nav a:hover{background:var(--surface2);color:var(--ink)}
 .actions{display:flex;gap:8px;align-items:center;margin-inline-start:auto}
 @media(min-width:900px){.nav{order:0;width:auto;margin-inline-start:12px}.actions{margin-inline-start:auto}}
-
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:11px 20px;font-weight:600;cursor:pointer;text-decoration:none;background:var(--duck);color:var(--duck-ink);transition:transform .12s}
 .btn:hover{transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .btn.small{padding:7px 14px;font-size:.9rem}
 .btn.brand{background:var(--brand);color:var(--surface)}
 .btn:disabled{opacity:.5;cursor:default;transform:none}
-
 /* hero */
 .hero{padding-block:clamp(32px,6vw,72px) clamp(40px,6vw,80px)}
 .hero .wrap{display:grid;gap:44px;align-items:center}
@@ -75,7 +72,7 @@ section{padding-block:clamp(44px,7vw,88px)}
 .hero-copy .row{display:flex;gap:12px;flex-wrap:wrap}
 .hero-note{font-size:.92rem;color:var(--muted)}
 .phone{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:30px;padding:18px;box-shadow:var(--shadow);width:100%;max-width:400px;margin-inline:auto;display:grid;gap:14px}
-.phone .sticker{position:absolute;inset-inline-end:-10px;top:-34px;width:92px;height:92px;transform:rotate(8deg)}
+.phone .sticker{position:absolute;inset-inline-end:-10px;top:-34px;width:92px;height:92px;object-fit:contain;background:#fff;border-radius:18px;padding:6px;transform:rotate(8deg);box-shadow:var(--shadow)}
 .phone .who{display:flex;align-items:center;gap:10px}
 .avatar{width:40px;height:40px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;font-weight:700;color:var(--brand)}
 .who small{display:block;color:var(--muted);line-height:1.2}
@@ -87,18 +84,15 @@ section{padding-block:clamp(44px,7vw,88px)}
 .busmap{display:block;width:100%;height:auto;direction:ltr}
 .eta{display:flex;align-items:baseline;gap:8px;color:var(--muted)}
 .eta b{font-family:var(--display);font-size:2.2rem;color:var(--ink);line-height:1}
-
 /* facts */
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border-block:1px solid var(--line)}
 .fact{padding:20px 16px;display:grid;gap:2px}
 .fact b{font-family:var(--display);font-size:2rem;line-height:1;color:var(--brand)}
 .fact span{color:var(--muted);font-size:.95rem}
-
 /* problem */
 .problems{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .problem{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:6px;align-content:start}
 .problem p{color:var(--muted)}
-
 /* modules */
 .modules{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .module{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:8px;align-content:start}
@@ -106,12 +100,10 @@ section{padding-block:clamp(44px,7vw,88px)}
 .module p{color:var(--muted);font-size:.96rem}
 .module.hot{border-color:var(--duck)}
 .tag{justify-self:start;font-size:.72rem;font-weight:700;background:var(--duck);color:var(--duck-ink);padding:2px 9px;border-radius:999px}
-
 /* roles */
 .roles{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .role{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:12px;align-content:start}
 .role ul{margin:0;padding-inline-start:18px;display:grid;gap:8px;color:var(--muted)}
-
 /* demo */
 .demo{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
 .tabs{display:flex;gap:6px;padding:10px;overflow-x:auto;border-bottom:1px solid var(--line);background:var(--surface2)}
@@ -121,6 +113,7 @@ section{padding-block:clamp(44px,7vw,88px)}
 @media(min-width:820px){.demo-body{padding:24px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.demo-body .full{grid-column:1/-1}}
 .status{min-height:1.6em;font-size:.95rem;font-weight:500;color:var(--good)}
 .status.err{color:var(--bad)}
+.status.ok{color:var(--good)}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px;min-width:0;align-content:start}
 .card h3{font-size:1.05rem}
 .card .sub{color:var(--muted);font-size:.9rem}
@@ -160,26 +153,22 @@ th{color:var(--muted);font-weight:600;font-size:.8rem}
 .badge.locked i{background:var(--surface2);color:var(--muted)}
 .big{font-family:var(--display);font-size:1.8rem;font-weight:800;line-height:1}
 .note{font-size:.85rem;color:var(--muted)}
-
 /* steps */
 .steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
 .step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:6px;align-content:start}
 .step::before{counter-increment:s;content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--duck);color:var(--duck-ink);display:grid;place-items:center;font-family:var(--display);font-weight:800;margin-bottom:6px}
 .step p{color:var(--muted);font-size:.96rem}
-
 /* pricing */
 .plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .plan{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .plan .price{font-family:var(--display);font-size:2.1rem;font-weight:800;line-height:1.1}
 .plan .per{color:var(--muted);font-size:.88rem}
 .plan.hot{border:2px solid var(--duck)}
-
 /* faq */
 .faq{display:grid;gap:10px;max-width:820px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
 summary{cursor:pointer;font-weight:600;padding:12px 0;list-style-position:outside}
 details p{color:var(--muted);padding-bottom:14px}
-
 /* contact */
 .contact{display:grid;gap:28px}
 @media(min-width:900px){.contact{grid-template-columns:.9fr 1.1fr}}
@@ -191,8 +180,6 @@ details p{color:var(--muted);padding-bottom:14px}
 .ready{background:var(--brand-soft);border-radius:14px;padding:14px;display:grid;gap:10px}
 .ready pre{margin:0;white-space:pre-wrap;font-family:inherit;font-size:.92rem;background:var(--surface);border-radius:10px;padding:10px}
 .ready .row{justify-content:flex-start}
-
-
 /* white label */
 .wl{display:grid;gap:36px;align-items:start}
 @media(min-width:920px){.wl{grid-template-columns:1fr 1fr}}
@@ -215,7 +202,6 @@ details p{color:var(--muted);padding-bottom:14px}
 .line{height:8px;border-radius:999px;background:var(--line)}
 .fakebtn{background:var(--bc);color:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600;justify-self:start}
 .mini .eta b{font-size:1.5rem}
-
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.92rem}
 footer .wrap{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 footer .val{direction:ltr;unicode-bidi:plaintext}
@@ -223,191 +209,162 @@ footer .val{direction:ltr;unicode-bidi:plaintext}
 </style>
 </head>
 <body>
-
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="duck" viewBox="0 0 120 120">
-    <path d="M18 74 q-12 -4 -14 -16 q12 2 22 10z" fill="#f0b400"/>
-    <ellipse cx="56" cy="80" rx="38" ry="27" fill="#ffc928"/>
-    <circle cx="82" cy="48" r="25" fill="#ffc928"/>
-    <path d="M32 78 q20 -18 42 3 q-18 15 -42 -3z" fill="#f0b400"/>
-    <path d="M102 50 q17 1 15 9 q-9 5 -22 -2z" fill="#ff9a1f"/>
-    <circle cx="90" cy="45" r="4" fill="#10243a"/><circle cx="91.3" cy="43.7" r="1.3" fill="#fff"/>
-    <circle cx="94" cy="55" r="4.5" fill="#ff8a6b" opacity=".55"/>
-    <path d="M60 28 L84 18 L108 28 L84 38z" fill="#1d5fa8"/>
-    <path d="M70 33 v9 q14 6 28 0 v-9" fill="#1d5fa8"/>
-    <path d="M106 28 v14" stroke="#ff9a1f" stroke-width="2.5" stroke-linecap="round"/><circle cx="106" cy="44" r="3" fill="#ff9a1f"/>
-  </symbol>
 </svg>
-
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#duck"/></svg><span data-i18n="brand">Ducky School</span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="#features" data-i18n="nav_features">Features</a>
-      <a href="#whitelabel" data-i18n="nav_brand">Your brand</a>
-      <a href="#roles" data-i18n="nav_roles">Who it is for</a>
-      <a href="#demo" data-i18n="nav_demo">Try the app</a>
-      <a href="#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
-    <div class="actions">
-      <button class="btn ghost small" id="langBtn" type="button">العربية</button>
-      <a class="btn small" href="#contact" data-i18n="cta_demo">Book a free demo</a>
-    </div>
-  </div>
+<div class="wrap">
+<a class="brand" href="#top"><img class="logo" alt="" src="data:image/png;base64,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"><span data-i18n="brand">Schools LMS</span></a>
+<nav class="nav" aria-label="Main">
+<a href="#features" data-i18n="nav_features">Features</a>
+<a href="#whitelabel" data-i18n="nav_brand">Your brand</a>
+<a href="#roles" data-i18n="nav_roles">Who it is for</a>
+<a href="#demo" data-i18n="nav_demo">Try the app</a>
+<a href="#contact" data-i18n="nav_contact">Contact</a>
+</nav>
+<div class="actions">
+<button class="btn ghost small" id="langBtn" type="button">العربية</button>
+<a class="btn small" href="#contact" data-i18n="cta_demo">Book a free demo</a>
+</div>
+</div>
 </header>
-
 <main id="top">
 <section class="hero">
-  <div class="wrap">
-    <div class="hero-copy">
-      <span class="eyebrow" data-i18n="hero_kicker"></span>
-      <h1 data-i18n="hero_h"></h1>
-      <p class="lede" data-i18n="hero_p"></p>
-      <div class="row">
-        <a class="btn" href="#contact" data-i18n="cta_demo"></a>
-        <a class="btn ghost" href="#demo" data-i18n="hero_cta2"></a>
-      </div>
-      <p class="hero-note" data-i18n="hero_note"></p>
-    </div>
-    <div class="phone" aria-label="App preview">
-      <svg class="sticker" aria-hidden="true"><use href="#duck"/></svg>
-      <div class="who"><div class="avatar">N</div><div><small data-i18n="mock_parent"></small><b data-i18n="mock_child"></b></div></div>
-      <div id="heroMap"></div>
-      <div class="eta"><span data-i18n="d_arrives"></span><b data-eta>6</b><span data-i18n="min"></span></div>
-      <div class="chips"><span class="chip good" data-i18n="mock_att"></span><span class="chip" data-i18n="mock_hw"></span><span class="chip" data-i18n="mock_fee"></span></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="hero-copy">
+<span class="eyebrow" data-i18n="hero_kicker"></span>
+<h1 data-i18n="hero_h"></h1>
+<p class="lede" data-i18n="hero_p"></p>
+<div class="row">
+<a class="btn" href="#contact" data-i18n="cta_demo"></a>
+<a class="btn ghost" href="#demo" data-i18n="hero_cta2"></a>
+</div>
+<p class="hero-note" data-i18n="hero_note"></p>
+</div>
+<div class="phone" aria-label="App preview">
+<img class="sticker" alt="" src="data:image/png;base64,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">
+<div class="who"><div class="avatar">N</div><div><small data-i18n="mock_parent"></small><b data-i18n="mock_child"></b></div></div>
+<div id="heroMap"></div>
+<div class="eta"><span data-i18n="d_arrives"></span><b data-eta>6</b><span data-i18n="min"></span></div>
+<div class="chips"><span class="chip good" data-i18n="mock_att"></span><span class="chip" data-i18n="mock_hw"></span><span class="chip" data-i18n="mock_fee"></span></div>
+</div>
+</div>
 </section>
-
 <div class="wrap"><div class="facts" id="facts"></div></div>
-
 <section>
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="prob_eyebrow"></span><h2 data-i18n="prob_h"></h2></div>
-    <div class="problems" id="problems"></div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="prob_eyebrow"></span><h2 data-i18n="prob_h"></h2></div>
+<div class="problems" id="problems"></div>
+</div>
 </section>
-
 <section class="band" id="features">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="nav_features"></span><h2 data-i18n="mod_h"></h2><p class="lede" data-i18n="mod_p"></p></div>
-    <div class="modules" id="modules"></div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="nav_features"></span><h2 data-i18n="mod_h"></h2><p class="lede" data-i18n="mod_p"></p></div>
+<div class="modules" id="modules"></div>
+</div>
 </section>
-
 <section id="whitelabel">
-  <div class="wrap wl">
-    <div>
-      <div class="head"><span class="eyebrow" data-i18n="nav_brand"></span><h2 data-i18n="wl_h"></h2><p class="lede" data-i18n="wl_p"></p></div>
-      <ul class="ticks" id="wlList"></ul>
-      <a class="btn" href="#contact" data-i18n="cta_demo"></a>
-    </div>
-    <div class="formcard">
-      <h3 data-i18n="wl_try"></h3>
-      <div class="field"><label for="brandName" data-i18n="wl_name"></label><input id="brandName" dir="auto" maxlength="40"></div>
-      <div class="field"><span class="lbl" data-i18n="wl_color"></span><div class="swatches" id="swatches" role="radiogroup"></div></div>
-      <div class="previews" id="brandPreview">
-        <div><div class="pv-label" data-i18n="wl_app"></div>
-          <div class="mini"><div class="mini-head"><span class="mini-icon bIcon"></span><b class="bName"></b></div>
-            <div class="mini-body"><div class="eta"><span data-i18n="d_arrives"></span><b data-eta>6</b><span data-i18n="min"></span></div><div class="chips"><span class="chip good" data-i18n="mock_att"></span><span class="chip" data-i18n="mock_hw"></span></div></div></div></div>
-        <div><div class="pv-label" data-i18n="wl_site"></div>
-          <div class="mini"><div class="url">yourschool.com</div><div class="mini-head"><span class="mini-icon bIcon"></span><b class="bName"></b></div>
-            <div class="mini-body"><span class="line" style="width:85%"></span><span class="line" style="width:60%"></span><span class="fakebtn" data-i18n="wl_login"></span></div></div></div>
-      </div>
-      <p class="note" data-i18n="wl_note"></p>
-    </div>
-  </div>
+<div class="wrap wl">
+<div>
+<div class="head"><span class="eyebrow" data-i18n="nav_brand"></span><h2 data-i18n="wl_h"></h2><p class="lede" data-i18n="wl_p"></p></div>
+<ul class="ticks" id="wlList"></ul>
+<a class="btn" href="#contact" data-i18n="cta_demo"></a>
+</div>
+<div class="formcard">
+<h3 data-i18n="wl_try"></h3>
+<div class="field"><label for="brandName" data-i18n="wl_name"></label><input id="brandName" dir="auto" maxlength="40"></div>
+<div class="field"><span class="lbl" data-i18n="wl_color"></span><div class="swatches" id="swatches" role="radiogroup"></div></div>
+<div class="previews" id="brandPreview">
+<div><div class="pv-label" data-i18n="wl_app"></div>
+<div class="mini"><div class="mini-head"><span class="mini-icon bIcon"></span><b class="bName"></b></div>
+<div class="mini-body"><div class="eta"><span data-i18n="d_arrives"></span><b data-eta>6</b><span data-i18n="min"></span></div><div class="chips"><span class="chip good" data-i18n="mock_att"></span><span class="chip" data-i18n="mock_hw"></span></div></div></div></div>
+<div><div class="pv-label" data-i18n="wl_site"></div>
+<div class="mini"><div class="url">yourschool.com</div><div class="mini-head"><span class="mini-icon bIcon"></span><b class="bName"></b></div>
+<div class="mini-body"><span class="line" style="width:85%"></span><span class="line" style="width:60%"></span><span class="fakebtn" data-i18n="wl_login"></span></div></div></div>
+</div>
+<p class="note" data-i18n="wl_note"></p>
+</div>
+</div>
 </section>
-
 <section id="roles">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="nav_roles"></span><h2 data-i18n="roles_h"></h2></div>
-    <div class="roles" id="roleCards"></div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="nav_roles"></span><h2 data-i18n="roles_h"></h2></div>
+<div class="roles" id="roleCards"></div>
+</div>
 </section>
-
 <section class="band" id="demo">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="nav_demo"></span><h2 data-i18n="demo_h"></h2><p class="lede" data-i18n="demo_p"></p></div>
-    <div class="demo">
-      <div class="tabs" role="tablist" id="tabs"></div>
-      <div class="demo-body" id="demoBody"></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="nav_demo"></span><h2 data-i18n="demo_h"></h2><p class="lede" data-i18n="demo_p"></p></div>
+<div class="demo">
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="demo-body" id="demoBody"></div>
+</div>
+</div>
 </section>
-
 <section>
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="roll_eyebrow"></span><h2 data-i18n="roll_h"></h2></div>
-    <div class="steps" id="steps"></div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="roll_eyebrow"></span><h2 data-i18n="roll_h"></h2></div>
+<div class="steps" id="steps"></div>
+</div>
 </section>
-
 <section class="band">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow" data-i18n="faq_eyebrow"></span><h2 data-i18n="faq_h"></h2></div>
-    <div class="faq" id="faq"></div>
-  </div>
+<div class="wrap">
+<div class="head"><span class="eyebrow" data-i18n="faq_eyebrow"></span><h2 data-i18n="faq_h"></h2></div>
+<div class="faq" id="faq"></div>
+</div>
 </section>
-
 <section class="band" id="contact">
-  <div class="wrap contact">
-    <div>
-      <div class="head"><span class="eyebrow" data-i18n="nav_contact"></span><h2 data-i18n="c_h"></h2><p class="lede" data-i18n="c_p"></p></div>
-      <div class="reach">
-        <div class="item"><div><small data-i18n="c_email"></small><span class="val" id="emailVal">ahmed.samer806@gmail.com</span></div><button class="btn ghost small" type="button" data-copy="ahmed.samer806@gmail.com" data-sel="#emailVal" data-i18n="c_copy"></button></div>
-        <div class="item"><div><small data-i18n="c_phone"></small><span class="val" id="phoneVal">+201032516370</span></div><button class="btn ghost small" type="button" data-copy="+201032516370" data-sel="#phoneVal" data-i18n="c_copy"></button></div>
-        <a class="btn brand" id="waDirect" href="https://wa.me/201032516370" target="_blank" rel="noopener" data-i18n="c_wa"></a>
-      </div>
-    </div>
-    <form class="formcard" id="contactForm" novalidate>
-      <div class="field"><label for="fName" data-i18n="f_name"></label><input id="fName" autocomplete="name"></div>
-      <div class="field"><label for="fSchool" data-i18n="f_school"></label><input id="fSchool"></div>
-      <div class="field"><label for="fPhone" data-i18n="f_phone"></label><input id="fPhone" type="tel" autocomplete="tel" dir="ltr"></div>
-      <div class="field"><label for="fMsg" data-i18n="f_msg"></label><textarea id="fMsg"></textarea></div>
-      <button class="btn" type="submit" data-i18n="f_btn"></button>
-      <div class="status err" id="formErr" role="status"></div>
-      <div class="ready" id="ready" hidden>
-        <p data-i18n="f_ready"></p>
-        <pre id="readyText"></pre>
-        <div class="row">
-          <a class="btn brand small" id="waSend" href="#" target="_blank" rel="noopener" data-i18n="f_wa"></a>
-          <a class="btn ghost small" id="mailSend" href="#" data-i18n="f_mail"></a>
-          <button class="btn ghost small" id="copyReq" type="button" data-i18n="f_copy"></button>
-        </div>
-      </div>
-    </form>
-  </div>
+<div class="wrap contact">
+<div>
+<div class="head"><span class="eyebrow" data-i18n="nav_contact"></span><h2 data-i18n="c_h"></h2><p class="lede" data-i18n="c_p"></p></div>
+<div class="reach">
+<div class="item"><div><small data-i18n="c_email"></small><span class="val" id="emailVal">ahmed.samer806@gmail.com</span></div><button class="btn ghost small" type="button" data-copy="ahmed.samer806@gmail.com" data-sel="#emailVal" data-i18n="c_copy"></button></div>
+<div class="item"><div><small data-i18n="c_phone"></small><span class="val" id="phoneVal">+201032516370</span></div><button class="btn ghost small" type="button" data-copy="+201032516370" data-sel="#phoneVal" data-i18n="c_copy"></button></div>
+<a class="btn brand" id="waDirect" href="https://wa.me/201032516370" target="_blank" rel="noopener" data-i18n="c_wa"></a>
+</div>
+</div>
+<form class="formcard" id="contactForm" novalidate>
+<div class="field"><label for="fName" data-i18n="f_name"></label><input id="fName" autocomplete="name"></div>
+<div class="field"><label for="fSchool" data-i18n="f_school"></label><input id="fSchool"></div>
+<div class="field"><label for="fPhone" data-i18n="f_phone"></label><input id="fPhone" type="tel" autocomplete="tel" dir="ltr"></div>
+<div class="field"><label for="fMsg" data-i18n="f_msg"></label><textarea id="fMsg"></textarea></div>
+<button class="btn" type="submit" data-i18n="f_btn"></button>
+<div class="status err" id="formErr" role="status"></div>
+<div class="ready" id="ready" hidden>
+<p data-i18n="f_ready"></p>
+<pre id="readyText"></pre>
+<div class="row">
+<a class="btn brand small" id="waSend" href="#" target="_blank" rel="noopener" data-i18n="f_wa"></a>
+<a class="btn ghost small" id="mailSend" href="#" data-i18n="f_mail"></a>
+<button class="btn ghost small" id="copyReq" type="button" data-i18n="f_copy"></button>
+</div>
+</div>
+</form>
+</div>
 </section>
 </main>
-
 <footer>
-  <div class="wrap">
-    <span data-i18n="foot_rights"></span>
-    <span data-i18n="foot_tag"></span>
-    <span class="val">ahmed.samer806@gmail.com · +201032516370</span>
-  </div>
+<div class="wrap">
+<span data-i18n="foot_rights"></span>
+<span data-i18n="foot_tag"></span>
+<span class="val">ahmed.samer806@gmail.com · +201032516370</span>
+</div>
 </footer>
-
 <script>
 (function(){
 'use strict';
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-
 /* ---------- translations ---------- */
 var T={en:{},ar:{}};
 function add(k,e,a){T.en[k]=e;T.ar[k]=a}
 var lang='en';
-try{var saved=localStorage.getItem('ducky-lang');if(saved==='ar'||saved==='en'){lang=saved}else if((navigator.language||'').toLowerCase().indexOf('ar')===0){lang='ar'}}catch(e){}
+try{var saved=localStorage.getItem('schoolslms-lang');if(saved==='ar'||saved==='en'){lang=saved}else if((navigator.language||'').toLowerCase().indexOf('ar')===0){lang='ar'}}catch(e){}
 function t(k){return T[lang][k]!==undefined?T[lang][k]:(T.en[k]!==undefined?T.en[k]:k)}
 function num(n){return lang==='ar'?String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}):String(n)}
 function money(n){return num(n.toLocaleString('en-US'))+' '+t('egp')}
 function fmtDate(iso,withYear){var o={day:'numeric',month:'short'};if(withYear)o.year='numeric';return new Intl.DateTimeFormat(lang==='ar'?'ar-EG':'en-GB',o).format(new Date(iso+'T12:00:00'))}
-
-add('brand','Ducky School','داكي سكول');
+add('brand','Schools LMS','سكولز إل إم إس');
 add('nav_features','Features','المميزات');
 add('nav_roles','Who it is for','لمن هذا التطبيق');
 add('nav_demo','Try the app','جرّب التطبيق');
@@ -430,7 +387,6 @@ add('min','min','دقيقة');
 add('map_alt','Map showing the school bus moving along its route','خريطة تُظهر أتوبيس المدرسة على مساره');
 add('map_school','School','المدرسة');
 add('map_home','Home','البيت');
-
 add('prob_eyebrow','The problem today','المشكلة الآن');
 add('prob_h','Right now, most schools run on WhatsApp groups and spreadsheets.','معظم المدارس تعمل الآن بمجموعات واتساب وجداول إكسل.');
 add('p1_h','Parents call the driver five times a morning','أولياء الأمور يتصلون بالسائق خمس مرات كل صباح');
@@ -439,7 +395,6 @@ add('p2_h','Fees live in spreadsheets','المصاريف داخل جداول إ�
 add('p2_b','Reminders are manual and receipts get lost.','التذكيرات يدوية والإيصالات تضيع.');
 add('p3_h','Grades and attendance sit in different places','الدرجات والحضور في أماكن مختلفة');
 add('p3_b','Parents see the full picture only at meetings.','لا يرى ولي الأمر الصورة كاملة إلا في الاجتماعات.');
-
 add('mod_h','Everything the school runs on, connected','كل ما تحتاجه المدرسة، مترابط');
 add('mod_p','Enter something once. Teachers, parents and students see it where they need it.','تُدخل المعلومة مرة واحدة، ثم يراها المدرس وولي الأمر والطالب في المكان المناسب.');
 add('m1_h','Learning (LMS)','نظام التعلّم');
@@ -459,12 +414,10 @@ add('m7_h','Exams and report cards','الامتحانات وكشوف الدرج�
 add('m7_b','Exam schedules, grade entry, report cards and promotion to the next year.','جداول الامتحانات وإدخال الدرجات وكشوف الدرجات والنقل للعام التالي.');
 add('m8_h','Reports and analytics','التقارير والتحليلات');
 add('m8_b','Dashboards for attendance, fees and performance, so problems show early.','لوحات للحضور والمصاريف والأداء، لتظهر المشكلات مبكرًا.');
-
 add('facts1','modules in one platform','وحدات في منصة واحدة');
 add('facts2','apps: parent, student, teacher, school','تطبيقات: ولي الأمر والطالب والمدرس والمدرسة');
 add('facts3','languages: Arabic and English','لغتان: العربية والإنجليزية');
 add('facts4','separate app and website for each school','تطبيق وموقع مستقلان لكل مدرسة');
-
 add('roles_h','One platform, four views','منصة واحدة بأربع واجهات');
 add('role_parent','Parent','ولي الأمر');
 add('role_student','Student','الطالب');
@@ -478,7 +431,6 @@ add('rp_parent','See the bus on a live map with its arrival time|Get alerts when
 add('rp_student','A clear list of homework and due dates|Streaks and badges that make finishing work fun|Timetable, grades and school notices in one place','قائمة واضحة بالواجبات ومواعيد التسليم|نقاط وشارات تجعل إنجاز المهام ممتعًا|الجدول والدرجات وإعلانات المدرسة في مكان واحد');
 add('rp_teacher','Take attendance in a few taps|Post homework and enter grades once|Message parents without sharing your phone number','سجّل الحضور بلمسات قليلة|انشر الواجبات وأدخل الدرجات مرة واحدة|راسل أولياء الأمور دون مشاركة رقم هاتفك');
 add('rp_admin','Track fees, attendance and buses on one dashboard|Publish announcements to the right classes|Export reports for the board and the authorities','تابع المصاريف والحضور والأتوبيسات من لوحة واحدة|انشر الإعلانات للفصول المناسبة|استخرج التقارير للإدارة والجهات المختصة');
-
 add('demo_h','Try it. Change something, then switch roles.','جرّبه. غيّر شيئًا ثم بدّل الدور.');
 add('demo_p','This is sample data. Mark a student absent as the teacher, then open the parent view. Post homework as the teacher, then check the student view.','هذه بيانات تجريبية. سجّل غياب طالب كمدرس ثم افتح واجهة ولي الأمر. انشر واجبًا كمدرس ثم راجع واجهة الطالب.');
 add('egp','EGP','ج.م');
@@ -500,7 +452,6 @@ add('hw_t3','Plant life cycle drawing','رسم دورة حياة النبات');
 add('hw_t4','Reading summary: chapter 3','تلخيص القراءة: الفصل الثالث');
 add('term1','Term 1','الفصل الدراسي الأول');
 add('term2','Term 2','الفصل الدراسي الثاني');
-
 add('pd_hello','Parent of Nour Hassan · Grade 5A','ولي أمر نور حسن · الصف الخامس أ');
 add('pd_bus','Bus 7 · ride home','أتوبيس ٧ · رحلة العودة');
 add('ev_board','Boarding recorded for Nour at 1:48 PM','تم تسجيل صعود نور إلى الأتوبيس الساعة ١:٤٨ م');
@@ -519,9 +470,8 @@ add('hw_open','Due','مطلوب');
 add('pd_fees','Fees','المصاريف');
 add('paid','Paid','مدفوع');
 add('due','Due','يستحق');
-
 add('s_hi','Hi Nour!','أهلًا نور!');
-add('s_points','Ducky points','نقاط داكي');
+add('s_points','Schools LMS points','نقاط سكولز إل إم إس');
 add('s_streak','day streak','أيام متتالية');
 add('s_submit','Submit','سلّم');
 add('s_undo','Undo','تراجع');
@@ -532,7 +482,6 @@ add('b3','Top scorer','المتفوّق');
 add('s_lessons','Today\'s lessons','حصص اليوم');
 add('msg_submitted','Homework submitted. Your teacher and parent can see it.','تم تسليم الواجب. يراه المدرس وولي الأمر.');
 add('msg_undone','Submission withdrawn.','تم سحب التسليم.');
-
 add('t_att','Take attendance · Grade 5A','تسجيل الحضور · الصف الخامس أ');
 add('t_count','present','حاضرون');
 add('t_att_note','Parents get a notification when a child is marked absent.','يصل إشعار لولي الأمر عند تسجيل غياب الطالب.');
@@ -551,7 +500,6 @@ add('t_score','Score (0 to 100)','الدرجة (من ٠ إلى ١٠٠)');
 add('t_pub','Publish','نشر');
 add('msg_graded','Grade published. The student and parent see it now.','تم نشر الدرجة. يراها الطالب وولي الأمر الآن.');
 add('msg_err_score','Enter a score between 0 and 100.','أدخل درجة بين ٠ و١٠٠.');
-
 add('a_fees','Fees collected','المصاريف المحصّلة');
 add('a_of','of','من');
 add('a_att','Attendance today','الحضور اليوم');
@@ -569,7 +517,6 @@ add('a_text','Announcement','نص الإعلان');
 add('a_pub','Publish','نشر');
 add('msg_notice','Announcement published. Parents and students see it now.','تم نشر الإعلان. يراه أولياء الأمور والطلاب الآن.');
 add('msg_notice_err','Write the announcement first.','اكتب الإعلان أولًا.');
-
 add('roll_eyebrow','Getting started','البداية');
 add('roll_h','Live in days, with us beside you','تشغيل خلال أيام، ونحن بجانبك');
 add('r1_h','We move your data','ننقل بياناتك');
@@ -580,7 +527,6 @@ add('r3_h','We build and publish your apps','نبني تطبيقاتك وننش�
 add('r3_b','Your own app and website go live under your school\'s name.','يصبح تطبيقك وموقعك الخاصان متاحين باسم مدرستك.');
 add('r4_h','We train your team and stay','ندرّب فريقك ونبقى معك');
 add('r4_b','Short sessions for admins, teachers and bus supervisors, then support through the first term.','جلسات قصيرة للإدارة والمدرسين ومشرفي الأتوبيس، ثم دعم طوال الفصل الأول.');
-
 add('price_h','Simple pricing per student','أسعار بسيطة لكل طالب');
 add('price_p','Final prices depend on the size of your school and the modules you choose.','يعتمد السعر النهائي على حجم مدرستك والوحدات التي تختارها.');
 add('pl1_n','Starter','الأساسية');
@@ -594,10 +540,9 @@ add('pl3_p','From 40 EGP','من ٤٠ ج.م');
 add('pl3_b','Adds smart bus tracking, admissions, exams and an app with your school\'s name.','يضيف تتبّع الأتوبيس الذكي والقبول والامتحانات وتطبيقًا باسم مدرستك.');
 add('per','per student / month','للطالب شهريًا');
 add('pl3_tag','Includes bus tracking','يشمل تتبّع الأتوبيس');
-
 add('faq_eyebrow','Questions','أسئلة شائعة');
 add('faq_h','Things school owners ask first','ما يسأل عنه أصحاب المدارس أولًا');
-add('q1','Is Ducky School only an LMS?','هل داكي سكول نظام تعلّم فقط؟');
+add('q1','Is Schools LMS only an LMS?','هل سكولز إل إم إس نظام تعلّم فقط؟');
 add('a1','No. It also covers student records, admissions, fees, exams, announcements and school bus tracking, so the whole school works from the same information.','لا. يشمل أيضًا سجلات الطلاب والقبول والمصاريف والامتحانات والإعلانات وتتبّع أتوبيس المدرسة، فتعمل المدرسة كلها على المعلومات نفسها.');
 add('q2','How does bus tracking work?','كيف يعمل تتبّع الأتوبيس؟');
 add('a2','Each bus shares its location from a GPS unit or the driver\'s phone. Parents see the bus on a map with an arrival time, and get an alert when their child boards or gets off.','يرسل كل أتوبيس موقعه من جهاز GPS أو من هاتف السائق. يرى ولي الأمر الأتوبيس على الخريطة مع وقت الوصول، ويصله تنبيه عند صعود ابنه أو نزوله.');
@@ -605,7 +550,6 @@ add('q3','Can parents see fees in the app?','هل يستطيع أولياء ال
 add('a3','Yes. Parents see what is due and what has been paid, and get reminders. The school sees the same status on its dashboard.','نعم. يرى ولي الأمر ما هو مستحق وما تم دفعه، ويصله تذكير. وترى المدرسة الحالة نفسها في لوحتها.');
 add('q4','Who can see my child\'s information?','من يستطيع رؤية بيانات ابني؟');
 add('a4','Parents see only their own children. Teachers and staff see only what their role needs.','يرى ولي الأمر أبناءه فقط. ويرى المدرسون والموظفون ما يحتاجه دورهم فقط.');
-
 add('c_h','Book a free demo','احجز عرضًا مجانيًا');
 add('c_p','Tell us about your school. We will show you the app with your own classes and bus routes.','أخبرنا عن مدرستك، وسنعرض لك التطبيق بفصولك ومسارات أتوبيساتك.');
 add('c_email','Email','البريد الإلكتروني');
@@ -617,20 +561,22 @@ add('f_name','Your name','اسمك');
 add('f_school','School name','اسم المدرسة');
 add('f_phone','Your phone','رقم هاتفك');
 add('f_msg','Message','رسالتك');
-add('f_btn','Prepare my request','جهّز طلبي');
+add('f_sent','Thank you! We received your demo request and will contact you very soon. You can also message us on WhatsApp below.','شكراً ليك! استلمنا طلب العرض التجريبي وهنتواصل معاك قريب جداً. وتقدر كمان تبعتلنا على واتساب من تحت.');
+add('f_sending','Sending…','جاري الإرسال…');
+add('f_btn','Request a demo','اطلب عرضاً تجريبياً');
 add('f_err','Add your name and school name first.','أضف اسمك واسم المدرسة أولًا.');
-add('f_ready','Your request is ready, but it has not been sent yet. Choose how to send it:','طلبك جاهز لكنه لم يُرسل بعد. اختر طريقة الإرسال:');
+add('f_ready','We could not send it automatically. Please send your request on WhatsApp or email:','لم نتمكن من الإرسال تلقائياً. من فضلك ابعت طلبك على واتساب أو الإيميل:');
 add('f_wa','Send on WhatsApp','أرسل عبر واتساب');
 add('f_mail','Open in email app','افتح في تطبيق البريد');
 add('f_copy','Copy the text','انسخ النص');
-add('f_hello','Hello, I would like a Ducky School demo.','مرحبًا، أودّ حجز عرض لتطبيق داكي سكول.');
+add('f_hello','Hello, I would like a Schools LMS demo.','مرحبًا، أودّ حجز عرض لتطبيق سكولز إل إم إس.');
 add('f_l_name','Name','الاسم');
 add('f_l_school','School','المدرسة');
 add('f_l_phone','Phone','الهاتف');
 add('f_l_msg','Message','الرسالة');
 add('nav_brand','Your brand','هويتك');
 add('wl_h','Your school\'s name on the app, your colors on the website.','اسم مدرستك على التطبيق، وألوانها على الموقع.');
-add('wl_p','Ducky School is a white-label SaaS platform. For each school we build a separate app and website with your identity, all running on one platform that we keep updated.','داكي سكول منصة جاهزة للعلامة البيضاء. نبني لكل مدرسة تطبيقًا وموقعًا مستقلين بهوية مدرستك، وكلها تعمل على منصة واحدة نحدّثها باستمرار.');
+add('wl_p','Schools LMS is a white-label SaaS platform. For each school we build a separate app and website with your identity, all running on one platform that we keep updated.','سكولز إل إم إس منصة جاهزة للعلامة البيضاء. نبني لكل مدرسة تطبيقًا وموقعًا مستقلين بهوية مدرستك، وكلها تعمل على منصة واحدة نحدّثها باستمرار.');
 add('wl_b','Your own app on the App Store and Google Play, with your school\'s name and icon|Your own website and parent portal on your domain|Your logo, colors and language settings everywhere, including notifications|A separate system and separate data for every school|One platform behind it, so every school gets new features and fixes','تطبيقك الخاص على App Store وGoogle Play باسم مدرستك وأيقونتها|موقعك وبوابة أولياء الأمور على نطاق مدرستك|شعارك وألوانك وإعدادات اللغة في كل مكان، حتى الإشعارات|نظام مستقل وبيانات مستقلة لكل مدرسة|منصة واحدة خلف الجميع، فتصل المميزات الجديدة والتحسينات لكل المدارس');
 add('wl_try','Try your school\'s identity','جرّب هوية مدرستك');
 add('wl_name','School name','اسم المدرسة');
@@ -646,218 +592,215 @@ add('wl_c3','Crimson','قرمزي');
 add('wl_c4','Green','أخضر');
 add('wl_c5','Purple','بنفسجي');
 add('wl_c6','Orange','برتقالي');
-add('q5','Will parents see our school\'s name or Ducky School?','هل يرى أولياء الأمور اسم مدرستنا أم داكي سكول؟');
-add('a5','Your school\'s. Each school gets its own app and website with its own name, logo, colors and domain. Ducky School runs behind the scenes.','اسم مدرستكم. تحصل كل مدرسة على تطبيقها وموقعها بالاسم والشعار والألوان والنطاق الخاص بها، بينما يعمل داكي سكول خلف الكواليس.');
-add('foot_rights','© 2026 Ducky School','© ٢٠٢٦ داكي سكول');
+add('q5','Will parents see our school\'s name or Schools LMS?','هل يرى أولياء الأمور اسم مدرستنا أم سكولز إل إم إس؟');
+add('a5','Your school\'s. Each school gets its own app and website with its own name, logo, colors and domain. Schools LMS runs behind the scenes.','اسم مدرستكم. تحصل كل مدرسة على تطبيقها وموقعها بالاسم والشعار والألوان والنطاق الخاص بها، بينما يعمل سكولز إل إم إس خلف الكواليس.');
+add('foot_rights','© 2026 Schools LMS','© ٢٠٢٦ سكولز إل إم إس');
 add('foot_tag','School management, learning and bus tracking.','إدارة المدرسة والتعلّم وتتبّع الأتوبيس.');
-
 /* ---------- demo data ---------- */
 var roster=[
- {id:'nour',en:'Nour Hassan',ar:'نور حسن'},{id:'omar',en:'Omar Adel',ar:'عمر عادل'},
- {id:'salma',en:'Salma Nabil',ar:'سلمى نبيل'},{id:'youssef',en:'Youssef Tarek',ar:'يوسف طارق'},
- {id:'mariam',en:'Mariam Samy',ar:'مريم سامي'},{id:'ali',en:'Ali Mostafa',ar:'علي مصطفى'}];
+{id:'nour',en:'Nour Hassan',ar:'نور حسن'},{id:'omar',en:'Omar Adel',ar:'عمر عادل'},
+{id:'salma',en:'Salma Nabil',ar:'سلمى نبيل'},{id:'youssef',en:'Youssef Tarek',ar:'يوسف طارق'},
+{id:'mariam',en:'Mariam Samy',ar:'مريم سامي'},{id:'ali',en:'Ali Mostafa',ar:'علي مصطفى'}];
 var subjects=['en','ma','sc','ar'];
 var S={role:'parent',att:{},grades:{en:91.5,ma:84,sc:88,ar:95},
- hw:[{id:1,sub:'en',key:'hw_t1',due:'2026-12-22',done:false},{id:2,sub:'ma',key:'hw_t2',due:'2026-12-23',done:true},{id:3,sub:'sc',key:'hw_t3',due:'2026-12-24',done:false},{id:4,sub:'ar',key:'hw_t4',due:'2026-12-21',done:true}],
- fees:[{id:'t1',key:'term1',amt:4500,due:'2026-09-10',paid:true,method:'m_fawry'},{id:'t2',key:'term2',amt:4500,due:'2027-01-15',paid:false,method:''}],
- notices:[{key:'n1'},{key:'n2'}]};
+hw:[{id:1,sub:'en',key:'hw_t1',due:'2026-12-22',done:false},{id:2,sub:'ma',key:'hw_t2',due:'2026-12-23',done:true},{id:3,sub:'sc',key:'hw_t3',due:'2026-12-24',done:false},{id:4,sub:'ar',key:'hw_t4',due:'2026-12-21',done:true}],
+fees:[{id:'t1',key:'term1',amt:4500,due:'2026-09-10',paid:true,method:'m_fawry'},{id:'t2',key:'term2',amt:4500,due:'2027-01-15',paid:false,method:''}],
+notices:[{key:'n1'},{key:'n2'}]};
 roster.forEach(function(r){S.att[r.id]='present'});
 var lessons=[['8:30','en'],['9:20','ma'],['10:30','sc'],['11:20','ar']];
 var gradeCollect=[91,88,84,79,86,72];
-
 function sn(id){return t('subj_'+id)}
 function letter(s){var L=[[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[0,'D']];for(var i=0;i<L.length;i++){if(s>=L[i][0])return L[i][1]}return 'D'}
 function hwTitle(h){return h.key?t(h.key):h.title}
 function noticeText(n){return n.key?t(n.key):n.text}
 function score(n){return num((Math.round(n*10)/10).toFixed(1))}
-
 /* ---------- map ---------- */
 var ROUTE='M34 150 C96 150 90 62 166 80 S262 150 322 44';
 function mapSvg(){
- return '<svg class="busmap" viewBox="0 0 360 190" role="img" aria-label="'+esc(t('map_alt'))+'">'+
- '<rect width="360" height="190" fill="var(--map)"/>'+
- '<rect x="60" y="14" width="70" height="40" rx="8" fill="var(--road)" opacity=".7"/><rect x="214" y="96" width="80" height="46" rx="8" fill="var(--road)" opacity=".7"/><rect x="250" y="12" width="48" height="34" rx="8" fill="var(--road)" opacity=".5"/><rect x="120" y="140" width="60" height="36" rx="8" fill="var(--road)" opacity=".5"/>'+
- '<path d="'+ROUTE+'" fill="none" stroke="var(--road)" stroke-width="16" stroke-linecap="round"/>'+
- '<path class="route" d="'+ROUTE+'" fill="none" stroke="var(--brand)" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/>'+
- '<circle cx="34" cy="150" r="11" fill="var(--cap)"/><circle cx="322" cy="44" r="11" fill="var(--good)"/>'+
- '<text x="34" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">'+esc(t('map_school'))+'</text>'+
- '<text x="322" y="22" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">'+esc(t('map_home'))+'</text>'+
- '<g class="bus" transform="translate(34 150)"><rect x="-15" y="-10" width="30" height="20" rx="5" fill="var(--duck)" stroke="var(--ink)" stroke-width="2"/><rect x="-10" y="-6" width="8" height="6" rx="1.5" fill="var(--ink)"/><rect x="2" y="-6" width="8" height="6" rx="1.5" fill="var(--ink)"/><circle cx="-8" cy="11" r="3.5" fill="var(--ink)"/><circle cx="8" cy="11" r="3.5" fill="var(--ink)"/></g></svg>';
+return '<svg class="busmap" viewBox="0 0 360 190" role="img" aria-label="'+esc(t('map_alt'))+'">'+
+'<rect width="360" height="190" fill="var(--map)"/>'+
+'<rect x="60" y="14" width="70" height="40" rx="8" fill="var(--road)" opacity=".7"/><rect x="214" y="96" width="80" height="46" rx="8" fill="var(--road)" opacity=".7"/><rect x="250" y="12" width="48" height="34" rx="8" fill="var(--road)" opacity=".5"/><rect x="120" y="140" width="60" height="36" rx="8" fill="var(--road)" opacity=".5"/>'+
+'<path d="'+ROUTE+'" fill="none" stroke="var(--road)" stroke-width="16" stroke-linecap="round"/>'+
+'<path class="route" d="'+ROUTE+'" fill="none" stroke="var(--brand)" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/>'+
+'<circle cx="34" cy="150" r="11" fill="var(--cap)"/><circle cx="322" cy="44" r="11" fill="var(--good)"/>'+
+'<text x="34" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">'+esc(t('map_school'))+'</text>'+
+'<text x="322" y="22" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">'+esc(t('map_home'))+'</text>'+
+'<g class="bus" transform="translate(34 150)"><rect x="-15" y="-10" width="30" height="20" rx="5" fill="var(--duck)" stroke="var(--ink)" stroke-width="2"/><rect x="-10" y="-6" width="8" height="6" rx="1.5" fill="var(--ink)"/><rect x="2" y="-6" width="8" height="6" rx="1.5" fill="var(--ink)"/><circle cx="-8" cy="11" r="3.5" fill="var(--ink)"/><circle cx="8" cy="11" r="3.5" fill="var(--ink)"/></g></svg>';
 }
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var P=.35;
 function moveBuses(){
- $$('.busmap').forEach(function(svg){
-  var path=svg.querySelector('.route'),bus=svg.querySelector('.bus');
-  if(!path||!bus)return;
-  var pt=path.getPointAtLength(P*path.getTotalLength());
-  bus.setAttribute('transform','translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+')');
- });
- var eta=num(Math.max(1,Math.ceil((1-P)*24)));
- $$('[data-eta]').forEach(function(el){if(el.textContent!==eta)el.textContent=eta});
+$$('.busmap').forEach(function(svg){
+var path=svg.querySelector('.route'),bus=svg.querySelector('.bus');
+if(!path||!bus)return;
+var pt=path.getPointAtLength(P*path.getTotalLength());
+bus.setAttribute('transform','translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+')');
+});
+var eta=num(Math.max(1,Math.ceil((1-P)*24)));
+$$('[data-eta]').forEach(function(el){if(el.textContent!==eta)el.textContent=eta});
 }
 function tick(ts){P=(ts/1000/80)%1;moveBuses();requestAnimationFrame(tick)}
-
 /* ---------- static sections ---------- */
 var ICONS={
- m1:'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zM4 5.5v16',
- m2:'M3 6h18v12H3zM7 10h4M7 14h6M15 10h2',
- m3:'M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4',
- m4:'M4 5h16v11H9l-5 4z',
- m5:'M3 7h18v12H3zM3 7l3-3h12l3 3M16 13h3',
- m6:'M5 4h14v13H5zM5 11h14M8 20v-3M16 20v-3M8 14h.01M16 14h.01',
- m7:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5',
- m8:'M4 20V10M10 20V4M16 20v-7M22 20H2'};
+m1:'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zM4 5.5v16',
+m2:'M3 6h18v12H3zM7 10h4M7 14h6M15 10h2',
+m3:'M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4',
+m4:'M4 5h16v11H9l-5 4z',
+m5:'M3 7h18v12H3zM3 7l3-3h12l3 3M16 13h3',
+m6:'M5 4h14v13H5zM5 11h14M8 20v-3M16 20v-3M8 14h.01M16 14h.01',
+m7:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5',
+m8:'M4 20V10M10 20V4M16 20v-7M22 20H2'};
 function renderStatic(){
- $('#facts').innerHTML=[['8','facts1'],['4','facts2'],['2','facts3'],['1:1','facts4']].map(function(f){return '<div class="fact"><b>'+num(f[0])+'</b><span>'+t(f[1])+'</span></div>'}).join('');
- $('#problems').innerHTML=['p1','p2','p3'].map(function(p){return '<div class="problem"><h3>'+t(p+'_h')+'</h3><p>'+t(p+'_b')+'</p></div>'}).join('');
- $('#modules').innerHTML=['m1','m2','m3','m4','m5','m6','m7','m8'].map(function(m){
-  return '<div class="module'+(m==='m6'?' hot':'')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+ICONS[m]+'"/></svg>'+(m==='m6'?'<span class="tag">'+t('m6_tag')+'</span>':'')+'<h3>'+t(m+'_h')+'</h3><p>'+t(m+'_b')+'</p></div>'}).join('');
- $('#roleCards').innerHTML=['parent','student','teacher','admin'].map(function(r){
-  return '<div class="role"><h3>'+t('rc_'+r)+'</h3><ul>'+t('rp_'+r).split('|').map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('');
- $('#steps').innerHTML=['r1','r2','r3','r4'].map(function(r){return '<div class="step"><h3>'+t(r+'_h')+'</h3><p>'+t(r+'_b')+'</p></div>'}).join('');
- $('#faq').innerHTML=['1','2','3','4','5'].map(function(n){return '<details><summary>'+t('q'+n)+'</summary><p>'+t('a'+n)+'</p></details>'}).join('');
- $('#wlList').innerHTML=t('wl_b').split('|').map(function(x){return '<li>'+x+'</li>'}).join('');
- renderSwatches();
- $('#heroMap').innerHTML='<div class="mapwrap">'+mapSvg()+'</div>';
+$('#facts').innerHTML=[['8','facts1'],['4','facts2'],['2','facts3'],['1:1','facts4']].map(function(f){return '<div class="fact"><b>'+num(f[0])+'</b><span>'+t(f[1])+'</span></div>'}).join('');
+$('#problems').innerHTML=['p1','p2','p3'].map(function(p){return '<div class="problem"><h3>'+t(p+'_h')+'</h3><p>'+t(p+'_b')+'</p></div>'}).join('');
+$('#modules').innerHTML=['m1','m2','m3','m4','m5','m6','m7','m8'].map(function(m){
+return '<div class="module'+(m==='m6'?' hot':'')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+ICONS[m]+'"/></svg>'+(m==='m6'?'<span class="tag">'+t('m6_tag')+'</span>':'')+'<h3>'+t(m+'_h')+'</h3><p>'+t(m+'_b')+'</p></div>'}).join('');
+$('#roleCards').innerHTML=['parent','student','teacher','admin'].map(function(r){
+return '<div class="role"><h3>'+t('rc_'+r)+'</h3><ul>'+t('rp_'+r).split('|').map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'}).join('');
+$('#steps').innerHTML=['r1','r2','r3','r4'].map(function(r){return '<div class="step"><h3>'+t(r+'_h')+'</h3><p>'+t(r+'_b')+'</p></div>'}).join('');
+$('#faq').innerHTML=['1','2','3','4','5'].map(function(n){return '<details><summary>'+t('q'+n)+'</summary><p>'+t('a'+n)+'</p></details>'}).join('');
+$('#wlList').innerHTML=t('wl_b').split('|').map(function(x){return '<li>'+x+'</li>'}).join('');
+renderSwatches();
+$('#heroMap').innerHTML='<div class="mapwrap">'+mapSvg()+'</div>';
 }
-
 /* ---------- demo views ---------- */
 function card(title,body,cls){return '<section class="card '+(cls||'')+'"><h3>'+title+'</h3>'+body+'</section>'}
 function noticesCard(){return card(t('notices'),'<ul class="list">'+S.notices.map(function(n){return '<li class="row"><span>'+esc(noticeText(n))+'</span></li>'}).join('')+'</ul>')}
 function gradesCard(){
- return card(t('pd_grades'),'<div class="scroll"><table><thead><tr><th>'+t('pd_subject')+'</th><th>'+t('pd_score')+'</th><th>'+t('pd_grade')+'</th></tr></thead><tbody>'+
-  subjects.map(function(s){var v=S.grades[s];return '<tr><td>'+sn(s)+'</td><td>'+score(v)+'</td><td><span class="pill'+(v>=90?' good':v<80?' warn':'')+'">'+letter(v)+'</span></td></tr>'}).join('')+'</tbody></table></div>');
+return card(t('pd_grades'),'<div class="scroll"><table><thead><tr><th>'+t('pd_subject')+'</th><th>'+t('pd_score')+'</th><th>'+t('pd_grade')+'</th></tr></thead><tbody>'+
+subjects.map(function(s){var v=S.grades[s];return '<tr><td>'+sn(s)+'</td><td>'+score(v)+'</td><td><span class="pill'+(v>=90?' good':v<80?' warn':'')+'">'+letter(v)+'</span></td></tr>'}).join('')+'</tbody></table></div>');
 }
 function hwList(editable){
- return '<ul class="list">'+S.hw.map(function(h){
-  var right=editable?'<button class="btn small'+(h.done?' ghost':'')+'" type="button" data-act="submit" data-id="'+h.id+'">'+(h.done?t('s_undo'):t('s_submit'))+'</button>':'<span class="pill '+(h.done?'good':'warn')+'">'+(h.done?t('hw_done'):t('hw_open'))+'</span>';
-  return '<li class="row"><span>'+esc(hwTitle(h))+'<small>'+sn(h.sub)+' · '+t('due')+' '+fmtDate(h.due)+'</small></span>'+right+'</li>'}).join('')+'</ul>';
+return '<ul class="list">'+S.hw.map(function(h){
+var right=editable?'<button class="btn small'+(h.done?' ghost':'')+'" type="button" data-act="submit" data-id="'+h.id+'">'+(h.done?t('s_undo'):t('s_submit'))+'</button>':'<span class="pill '+(h.done?'good':'warn')+'">'+(h.done?t('hw_done'):t('hw_open'))+'</span>';
+return '<li class="row"><span>'+esc(hwTitle(h))+'<small>'+sn(h.sub)+' · '+t('due')+' '+fmtDate(h.due)+'</small></span>'+right+'</li>'}).join('')+'</ul>';
 }
 function parentView(){
- var absent=S.att.nour==='absent';
- var bus=card(t('pd_bus'),'<div class="mapwrap">'+mapSvg()+'</div><div class="eta"><span>'+t('d_arrives')+'</span><b data-eta>6</b><span>'+t('min')+'</span></div><ul class="events">'+(absent?'<li>'+t('ev_none')+'</li>':'<li>'+t('ev_board')+'</li><li>'+t('ev_left')+'</li>')+'</ul>','full');
- var att=card(t('pd_att'),'<div class="row"><span>'+t('today')+'</span><span class="pill '+(absent?'bad':'good')+'">'+t(absent?'absent':'present')+'</span></div><div class="row"><span>'+t('pd_abs')+'</span><b>'+num(3+(absent?1:0))+' '+t('days')+'</b></div>'+(absent?'<p class="note" style="color:var(--bad)">'+t('pd_notif')+'</p>':''));
- var fees=card(t('pd_fees'),'<ul class="list">'+S.fees.map(function(f){return '<li class="row"><span>'+t(f.key)+'<small>'+money(f.amt)+' · '+t('due')+' '+fmtDate(f.due,true)+'</small></span><span class="pill '+(f.paid?'good':'warn')+'">'+t(f.paid?'paid':'due')+'</span></li>'}).join('')+'</ul>');
- return bus+att+fees+gradesCard()+card(t('pd_hw'),hwList(false))+noticesCard();
+var absent=S.att.nour==='absent';
+var bus=card(t('pd_bus'),'<div class="mapwrap">'+mapSvg()+'</div><div class="eta"><span>'+t('d_arrives')+'</span><b data-eta>6</b><span>'+t('min')+'</span></div><ul class="events">'+(absent?'<li>'+t('ev_none')+'</li>':'<li>'+t('ev_board')+'</li><li>'+t('ev_left')+'</li>')+'</ul>','full');
+var att=card(t('pd_att'),'<div class="row"><span>'+t('today')+'</span><span class="pill '+(absent?'bad':'good')+'">'+t(absent?'absent':'present')+'</span></div><div class="row"><span>'+t('pd_abs')+'</span><b>'+num(3+(absent?1:0))+' '+t('days')+'</b></div>'+(absent?'<p class="note" style="color:var(--bad)">'+t('pd_notif')+'</p>':''));
+var fees=card(t('pd_fees'),'<ul class="list">'+S.fees.map(function(f){return '<li class="row"><span>'+t(f.key)+'<small>'+money(f.amt)+' · '+t('due')+' '+fmtDate(f.due,true)+'</small></span><span class="pill '+(f.paid?'good':'warn')+'">'+t(f.paid?'paid':'due')+'</span></li>'}).join('')+'</ul>');
+return bus+att+fees+gradesCard()+card(t('pd_hw'),hwList(false))+noticesCard();
 }
 function studentView(){
- var done=S.hw.filter(function(h){return h.done}).length;
- var top=Math.max.apply(null,subjects.map(function(s){return S.grades[s]}));
- var bd=[['b1',true],['b2',done>=3],['b3',top>=95]];
- var hello=card(t('s_hi'),'<div class="row"><div><div class="big">'+num(120+done*15)+'</div><span class="note">'+t('s_points')+'</span></div><div><div class="big">'+num(6)+'</div><span class="note">'+t('s_streak')+'</span></div></div><div class="badges">'+bd.map(function(b){return '<div class="badge'+(b[1]?'':' locked')+'"><i>'+(b[1]?'★':'·')+'</i>'+t(b[0])+'</div>'}).join('')+'</div>','full');
- var tt=card(t('s_lessons'),'<ul class="list">'+lessons.map(function(l){return '<li class="row"><span>'+sn(l[1])+'</span><span class="pill">'+num(l[0])+'</span></li>'}).join('')+'</ul>');
- return hello+card(t('pd_hw'),hwList(true))+tt+gradesCard()+noticesCard();
+var done=S.hw.filter(function(h){return h.done}).length;
+var top=Math.max.apply(null,subjects.map(function(s){return S.grades[s]}));
+var bd=[['b1',true],['b2',done>=3],['b3',top>=95]];
+var hello=card(t('s_hi'),'<div class="row"><div><div class="big">'+num(120+done*15)+'</div><span class="note">'+t('s_points')+'</span></div><div><div class="big">'+num(6)+'</div><span class="note">'+t('s_streak')+'</span></div></div><div class="badges">'+bd.map(function(b){return '<div class="badge'+(b[1]?'':' locked')+'"><i>'+(b[1]?'★':'·')+'</i>'+t(b[0])+'</div>'}).join('')+'</div>','full');
+var tt=card(t('s_lessons'),'<ul class="list">'+lessons.map(function(l){return '<li class="row"><span>'+sn(l[1])+'</span><span class="pill">'+num(l[0])+'</span></li>'}).join('')+'</ul>');
+return hello+card(t('pd_hw'),hwList(true))+tt+gradesCard()+noticesCard();
 }
 function teacherView(){
- var present=roster.filter(function(r){return S.att[r.id]==='present'}).length;
- var att=card(t('t_att'),'<p class="note">'+num(present)+' / '+num(roster.length)+' '+t('t_count')+'. '+t('t_att_note')+'</p><ul class="list">'+roster.map(function(r){
-  var p=S.att[r.id]==='present';
-  return '<li class="row"><span>'+esc(r[lang])+'</span><span class="seg" role="group" aria-label="'+esc(r[lang])+'"><button type="button" class="'+(p?'on':'')+'" data-act="att" data-id="'+r.id+'" data-v="present" aria-pressed="'+p+'">'+t('present')+'</button><button type="button" class="'+(p?'':'on')+'" data-act="att" data-id="'+r.id+'" data-v="absent" aria-pressed="'+(!p)+'">'+t('absent')+'</button></span></li>'}).join('')+'</ul>');
- var opts=subjects.map(function(s){return '<option value="'+s+'">'+sn(s)+'</option>'}).join('');
- var post=card(t('t_post'),'<div class="form-grid"><div class="field"><label for="hwTitle">'+t('t_title')+'</label><input id="hwTitle"></div><div class="field"><label for="hwSub">'+t('t_subject')+'</label><select id="hwSub">'+opts+'</select></div><div class="field"><label for="hwDue">'+t('t_due')+'</label><input id="hwDue" type="date" value="2026-12-27"></div><button class="btn" type="button" data-act="post">'+t('t_post_btn')+'</button></div>');
- var grade=card(t('t_grade'),'<p class="note">'+t('t_grade_for')+'</p><div class="form-grid"><div class="field"><label for="gSub">'+t('t_subject')+'</label><select id="gSub">'+opts+'</select></div><div class="field"><label for="gScore">'+t('t_score')+'</label><input id="gScore" type="number" min="0" max="100" step="0.5" value="90"></div><button class="btn" type="button" data-act="grade">'+t('t_pub')+'</button></div>');
- return att+'<div style="display:grid;gap:16px;min-width:0">'+post+grade+'</div>';
+var present=roster.filter(function(r){return S.att[r.id]==='present'}).length;
+var att=card(t('t_att'),'<p class="note">'+num(present)+' / '+num(roster.length)+' '+t('t_count')+'. '+t('t_att_note')+'</p><ul class="list">'+roster.map(function(r){
+var p=S.att[r.id]==='present';
+return '<li class="row"><span>'+esc(r[lang])+'</span><span class="seg" role="group" aria-label="'+esc(r[lang])+'"><button type="button" class="'+(p?'on':'')+'" data-act="att" data-id="'+r.id+'" data-v="present" aria-pressed="'+p+'">'+t('present')+'</button><button type="button" class="'+(p?'':'on')+'" data-act="att" data-id="'+r.id+'" data-v="absent" aria-pressed="'+(!p)+'">'+t('absent')+'</button></span></li>'}).join('')+'</ul>');
+var opts=subjects.map(function(s){return '<option value="'+s+'">'+sn(s)+'</option>'}).join('');
+var post=card(t('t_post'),'<div class="form-grid"><div class="field"><label for="hwTitle">'+t('t_title')+'</label><input id="hwTitle"></div><div class="field"><label for="hwSub">'+t('t_subject')+'</label><select id="hwSub">'+opts+'</select></div><div class="field"><label for="hwDue">'+t('t_due')+'</label><input id="hwDue" type="date" value="2026-12-27"></div><button class="btn" type="button" data-act="post">'+t('t_post_btn')+'</button></div>');
+var grade=card(t('t_grade'),'<p class="note">'+t('t_grade_for')+'</p><div class="form-grid"><div class="field"><label for="gSub">'+t('t_subject')+'</label><select id="gSub">'+opts+'</select></div><div class="field"><label for="gScore">'+t('t_score')+'</label><input id="gScore" type="number" min="0" max="100" step="0.5" value="90"></div><button class="btn" type="button" data-act="grade">'+t('t_pub')+'</button></div>');
+return att+'<div style="display:grid;gap:16px;min-width:0">'+post+grade+'</div>';
 }
 function adminView(){
- var collected=1350000+(S.fees[1].paid?4500:0),expected=1800000,pct=Math.round(collected/expected*100);
- var present=roster.filter(function(r){return S.att[r.id]==='present'}).length;
- var kpis='<div class="kpis full"><div class="kpi"><b>'+money(collected)+'</b><span>'+t('a_fees')+' · '+num(pct)+'% '+t('a_of')+' '+money(expected)+'</span></div><div class="kpi"><b>'+num(95)+'%</b><span>'+t('a_att')+'</span></div><div class="kpi"><b>'+num(present)+' / '+num(roster.length)+'</b><span>'+t('a_5a')+'</span></div><div class="kpi"><b>'+num(11)+' / '+num(12)+'</b><span>'+t('a_buses')+'</span></div></div>';
- var classes=card(t('a_classes'),'<ul class="list">'+gradeCollect.map(function(v,i){return '<li class="row" style="flex-wrap:nowrap"><span style="min-width:84px">'+t('a_grade')+' '+num(i+1)+'</span><span class="bar" style="flex:1"><i style="width:'+v+'%"></i></span><b>'+num(v)+'%</b></li>'}).join('')+'</ul>');
- var buses=card(t('a_bus_list'),'<ul class="list">'+[['3','st_route','good'],['5','st_school',''],['7','st_route','good'],['9','st_late','warn']].map(function(b){return '<li class="row"><span>'+t('bus_n')+' '+num(b[0])+'</span><span class="pill '+b[2]+'">'+t(b[1])+'</span></li>'}).join('')+'</ul>');
- var ann=card(t('a_announce'),'<div class="field"><label for="noticeText">'+t('a_text')+'</label><textarea id="noticeText"></textarea></div><button class="btn" type="button" data-act="notice">'+t('a_pub')+'</button>','full');
- return kpis+classes+buses+ann;
+var collected=1350000+(S.fees[1].paid?4500:0),expected=1800000,pct=Math.round(collected/expected*100);
+var present=roster.filter(function(r){return S.att[r.id]==='present'}).length;
+var kpis='<div class="kpis full"><div class="kpi"><b>'+money(collected)+'</b><span>'+t('a_fees')+' · '+num(pct)+'% '+t('a_of')+' '+money(expected)+'</span></div><div class="kpi"><b>'+num(95)+'%</b><span>'+t('a_att')+'</span></div><div class="kpi"><b>'+num(present)+' / '+num(roster.length)+'</b><span>'+t('a_5a')+'</span></div><div class="kpi"><b>'+num(11)+' / '+num(12)+'</b><span>'+t('a_buses')+'</span></div></div>';
+var classes=card(t('a_classes'),'<ul class="list">'+gradeCollect.map(function(v,i){return '<li class="row" style="flex-wrap:nowrap"><span style="min-width:84px">'+t('a_grade')+' '+num(i+1)+'</span><span class="bar" style="flex:1"><i style="width:'+v+'%"></i></span><b>'+num(v)+'%</b></li>'}).join('')+'</ul>');
+var buses=card(t('a_bus_list'),'<ul class="list">'+[['3','st_route','good'],['5','st_school',''],['7','st_route','good'],['9','st_late','warn']].map(function(b){return '<li class="row"><span>'+t('bus_n')+' '+num(b[0])+'</span><span class="pill '+b[2]+'">'+t(b[1])+'</span></li>'}).join('')+'</ul>');
+var ann=card(t('a_announce'),'<div class="field"><label for="noticeText">'+t('a_text')+'</label><textarea id="noticeText"></textarea></div><button class="btn" type="button" data-act="notice">'+t('a_pub')+'</button>','full');
+return kpis+classes+buses+ann;
 }
 function renderTabs(){
- $('#tabs').innerHTML=['parent','student','teacher','admin'].map(function(r){return '<button type="button" role="tab" id="tab-'+r+'" data-role="'+r+'" aria-selected="'+(S.role===r)+'">'+t('role_'+r)+'</button>'}).join('');
+$('#tabs').innerHTML=['parent','student','teacher','admin'].map(function(r){return '<button type="button" role="tab" id="tab-'+r+'" data-role="'+r+'" aria-selected="'+(S.role===r)+'">'+t('role_'+r)+'</button>'}).join('');
 }
 function renderDemo(){
- renderTabs();
- var v={parent:parentView,student:studentView,teacher:teacherView,admin:adminView}[S.role]();
- $('#demoBody').innerHTML='<div class="status full" id="demoMsg" role="status"></div>'+v+'<p class="note full">'+t('sample')+'</p>';
- moveBuses();
+renderTabs();
+var v={parent:parentView,student:studentView,teacher:teacherView,admin:adminView}[S.role]();
+$('#demoBody').innerHTML='<div class="status full" id="demoMsg" role="status"></div>'+v+'<p class="note full">'+t('sample')+'</p>';
+moveBuses();
 }
 function say(msg,err){var el=$('#demoMsg');if(!el)return;el.textContent=msg;el.className='status full'+(err?' err':'')}
-
 $('#tabs').addEventListener('click',function(e){var b=e.target.closest('[data-role]');if(!b)return;S.role=b.dataset.role;renderDemo()});
 $('#demoBody').addEventListener('click',function(e){
- var b=e.target.closest('[data-act]');if(!b)return;
- var act=b.dataset.act;
- if(act==='att'){S.att[b.dataset.id]=b.dataset.v;renderDemo();say(b.dataset.v==='absent'?t('msg_absent'):t('msg_present'));return}
- if(act==='submit'){var id=+b.dataset.id;S.hw.forEach(function(h){if(h.id===id){h.done=!h.done;renderDemo();say(h.done?t('msg_submitted'):t('msg_undone'))}});return}
- if(act==='post'){var title=$('#hwTitle').value.trim();if(!title){say(t('msg_err_title'),true);return}
-  S.hw.unshift({id:Date.now(),sub:$('#hwSub').value,title:title,due:$('#hwDue').value||'2026-12-27',done:false});renderDemo();say(t('msg_posted'));return}
- if(act==='grade'){var sc=parseFloat($('#gScore').value);if(isNaN(sc)||sc<0||sc>100){say(t('msg_err_score'),true);return}
-  S.grades[$('#gSub').value]=sc;renderDemo();say(t('msg_graded'));return}
- if(act==='notice'){var tx=$('#noticeText').value.trim();if(!tx){say(t('msg_notice_err'),true);return}
-  S.notices.unshift({text:tx});renderDemo();say(t('msg_notice'));return}
+var b=e.target.closest('[data-act]');if(!b)return;
+var act=b.dataset.act;
+if(act==='att'){S.att[b.dataset.id]=b.dataset.v;renderDemo();say(b.dataset.v==='absent'?t('msg_absent'):t('msg_present'));return}
+if(act==='submit'){var id=+b.dataset.id;S.hw.forEach(function(h){if(h.id===id){h.done=!h.done;renderDemo();say(h.done?t('msg_submitted'):t('msg_undone'))}});return}
+if(act==='post'){var title=$('#hwTitle').value.trim();if(!title){say(t('msg_err_title'),true);return}
+S.hw.unshift({id:Date.now(),sub:$('#hwSub').value,title:title,due:$('#hwDue').value||'2026-12-27',done:false});renderDemo();say(t('msg_posted'));return}
+if(act==='grade'){var sc=parseFloat($('#gScore').value);if(isNaN(sc)||sc<0||sc>100){say(t('msg_err_score'),true);return}
+S.grades[$('#gSub').value]=sc;renderDemo();say(t('msg_graded'));return}
+if(act==='notice'){var tx=$('#noticeText').value.trim();if(!tx){say(t('msg_notice_err'),true);return}
+S.notices.unshift({text:tx});renderDemo();say(t('msg_notice'));return}
 });
-
 /* ---------- contact ---------- */
 var EMAIL='ahmed.samer806@gmail.com',WA='201032516370';
 $$('[data-copy]').forEach(function(btn){
- btn.addEventListener('click',function(){
-  var done=function(){var old=btn.textContent;btn.textContent=t('c_copied');setTimeout(function(){btn.textContent=t('c_copy')},1500)};
-  var fallback=function(){var el=$(btn.dataset.sel);if(!el)return;var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r)};
-  try{navigator.clipboard.writeText(btn.dataset.copy).then(done,fallback)}catch(e){fallback()}
- });
+btn.addEventListener('click',function(){
+var done=function(){var old=btn.textContent;btn.textContent=t('c_copied');setTimeout(function(){btn.textContent=t('c_copy')},1500)};
+var fallback=function(){var el=$(btn.dataset.sel);if(!el)return;var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r)};
+try{navigator.clipboard.writeText(btn.dataset.copy).then(done,fallback)}catch(e){fallback()}
+});
 });
 var lastReq='';
 $('#contactForm').addEventListener('submit',function(e){
- e.preventDefault();
- var name=$('#fName').value.trim(),school=$('#fSchool').value.trim(),phone=$('#fPhone').value.trim(),msg=$('#fMsg').value.trim();
- var err=$('#formErr');
- if(!name||!school){err.textContent=t('f_err');$('#ready').hidden=true;return}
- err.textContent='';
- lastReq=[t('f_hello'),t('f_l_name')+': '+name,t('f_l_school')+': '+school].concat(phone?[t('f_l_phone')+': '+phone]:[]).concat(msg?[t('f_l_msg')+': '+msg]:[]).join('\n');
- $('#readyText').textContent=lastReq;
- $('#waSend').href='https://wa.me/'+WA+'?text='+encodeURIComponent(lastReq);
- $('#mailSend').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Ducky School demo')+'&body='+encodeURIComponent(lastReq);
- $('#ready').hidden=false;
+e.preventDefault();
+var name=$('#fName').value.trim(),school=$('#fSchool').value.trim(),phone=$('#fPhone').value.trim(),msg=$('#fMsg').value.trim();
+var err=$('#formErr');
+if(!name||!school){err.textContent=t('f_err');$('#ready').hidden=true;return}
+err.textContent='';
+lastReq=[t('f_hello'),t('f_l_name')+': '+name,t('f_l_school')+': '+school].concat(phone?[t('f_l_phone')+': '+phone]:[]).concat(msg?[t('f_l_msg')+': '+msg]:[]).join('\n');
+$('#readyText').textContent=lastReq;
+$('#waSend').href='https://wa.me/'+WA+'?text='+encodeURIComponent(lastReq);
+$('#mailSend').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Schools LMS demo')+'&body='+encodeURIComponent(lastReq);
+$('#ready').hidden=true;
+var st=$('#formErr');st.className='status';st.textContent=t('f_sending');
+var body={name:name,school:school,phone:phone||'-',message:msg||'-',_subject:'New Schools LMS demo request: '+school,_template:'table',_captcha:'false',_honey:''};
+try{
+fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
+.then(function(r){return r.json()})
+.then(function(j){if(j&&(j.success==='true'||j.success===true)){st.className='status ok';st.textContent=t('f_sent')}else{st.className='status err';st.textContent='';$('#ready').hidden=false}})
+.catch(function(){st.className='status err';st.textContent='';$('#ready').hidden=false});
+}catch(x){st.className='status err';st.textContent='';$('#ready').hidden=false}
 });
 $('#copyReq').addEventListener('click',function(){
- var b=this;var done=function(){b.textContent=t('c_copied');setTimeout(function(){b.textContent=t('f_copy')},1500)};
- var fb=function(){var r=document.createRange();r.selectNodeContents($('#readyText'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};
- try{navigator.clipboard.writeText(lastReq).then(done,fb)}catch(e){fb()}
+var b=this;var done=function(){b.textContent=t('c_copied');setTimeout(function(){b.textContent=t('f_copy')},1500)};
+var fb=function(){var r=document.createRange();r.selectNodeContents($('#readyText'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};
+try{navigator.clipboard.writeText(lastReq).then(done,fb)}catch(e){fb()}
 });
-
 /* ---------- brand preview ---------- */
 var COLORS=[['#0b6e7f','wl_c1'],['#3949ab','wl_c2'],['#b3261e','wl_c3'],['#1b7f3a','wl_c4'],['#7b3fa0','wl_c5'],['#c45a00','wl_c6']];
 var brandIdx=0,brandTouched=false;
 function renderSwatches(){
- $('#swatches').innerHTML=COLORS.map(function(c,i){return '<button type="button" class="sw" role="radio" aria-checked="'+(i===brandIdx)+'" aria-label="'+esc(t(c[1]))+'" data-i="'+i+'" style="--c:'+c[0]+'"></button>'}).join('');
+$('#swatches').innerHTML=COLORS.map(function(c,i){return '<button type="button" class="sw" role="radio" aria-checked="'+(i===brandIdx)+'" aria-label="'+esc(t(c[1]))+'" data-i="'+i+'" style="--c:'+c[0]+'"></button>'}).join('');
 }
 function updateBrand(){
- var name=$('#brandName').value.trim()||t('wl_default');
- var first=(Array.from(name)[0]||'D').toUpperCase();
- $('#brandPreview').style.setProperty('--bc',COLORS[brandIdx][0]);
- $$('.bName').forEach(function(el){el.textContent=name});
- $$('.bIcon').forEach(function(el){el.textContent=first});
+var name=$('#brandName').value.trim()||t('wl_default');
+var first=(Array.from(name)[0]||'D').toUpperCase();
+$('#brandPreview').style.setProperty('--bc',COLORS[brandIdx][0]);
+$$('.bName').forEach(function(el){el.textContent=name});
+$$('.bIcon').forEach(function(el){el.textContent=first});
 }
 $('#swatches').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(!b)return;brandIdx=+b.dataset.i;renderSwatches();updateBrand()});
 $('#brandName').addEventListener('input',function(){brandTouched=true;updateBrand()});
-
 /* ---------- language ---------- */
 function applyLang(){
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==='ar'?'rtl':'ltr';
- $$('[data-i18n]').forEach(function(el){el.textContent=t(el.dataset.i18n)});
- $('#langBtn').textContent=t('lang_btn');
- renderStatic();renderDemo();
- if(!brandTouched){$('#brandName').value=t('wl_default')}
- updateBrand();
- if(lastReq&&!$('#ready').hidden){$('#ready').hidden=true}
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+$$('[data-i18n]').forEach(function(el){el.textContent=t(el.dataset.i18n)});
+$('#langBtn').textContent=t('lang_btn');
+renderStatic();renderDemo();
+if(!brandTouched){$('#brandName').value=t('wl_default')}
+updateBrand();
+if(lastReq&&!$('#ready').hidden){$('#ready').hidden=true}
 }
 $('#langBtn').addEventListener('click',function(){
- lang=lang==='en'?'ar':'en';
- try{localStorage.setItem('ducky-lang',lang)}catch(e){}
- applyLang();
+lang=lang==='en'?'ar':'en';
+try{localStorage.setItem('schoolslms-lang',lang)}catch(e){}
+applyLang();
 });
-
 applyLang();
 if(reduce){P=.4;moveBuses()}else{requestAnimationFrame(tick)}
 })();
 </script>
-
 </body>
 </html>
